@@ -1,3 +1,6 @@
 *
 !.gitignore
 !*/
+!nginx/
+!nginx/conf.d/
+!nginx/conf.d/testfile.txt
