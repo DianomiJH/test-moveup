@@ -5,3 +5,5 @@
 !nginx/conf.d/
 !nginx/conf.d/testfile.txt
 !nginx/conf.d/newfile.txt
+!demo-bundle/
+!demo-bundle/alpha.txt
