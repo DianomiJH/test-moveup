@@ -5,3 +5,4 @@
 !nginx/conf.d/
 !nginx/conf.d/testfile.txt
 !nginx/conf.d/newfile.txt
+!nginx/conf.d/newfile2.txt
